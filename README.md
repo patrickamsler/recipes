@@ -1,44 +1,25 @@
-# What's next
+# Recipes
 
-* Install a syntax highlighting package for your text editor. We have packages for SublimeText and VSCode. See  [cooklang.org](https://cooklang.org/docs/syntax-highlighting/) for full instructions.
-* Add your own recipes. Dive into the Cook ecosystem and discover how easy it is to write in CookLang. It's the best way to learn the [CookLang syntax](https://cooklang.org/docs/spec/).
-* Check out the [use-cases](https://cooklang.org/docs/use-cases/) and user created recipes in [aggregator](https://recipes.cooklang.org/browse).
+My personal recipe collection, written in [Cooklang](https://cooklang.org/), a plain-text markup language for recipes. Each `.cook` file is a single recipe, and the recipes are sorted into folders by cuisine or category.
 
-### Read the recipe
+## Browse the recipes
 
-```sh
-cook recipe read "Risotto.cook"
-```
-
-### Scale a recipe
+Install the Cooklang CLI with Homebrew:
 
 ```sh
-cook recipe read "Risotto.cook:2"
+brew install cookcli
 ```
 
-### Create shopping list
-
-```sh
-cook shopping-list \
-  "Neapolitan Pizza.cook" \
-  "Risotto.cook" \
-  "Thai Green Curry.cook"
-```
-
-### Run a server
-
-In directory where you have your recipes run:
+Then start the web server from this directory:
 
 ```sh
 cook server
 ```
 
-Then open [http://127.0.0.1:9080](http://127.0.0.1:9080) in your browser.
+Open [http://127.0.0.1:9080](http://127.0.0.1:9080) in your browser to browse the recipes, scale them and build shopping lists.
 
-### Automate something
+See the [CLI documentation](https://cooklang.org/docs/getting-started-commands/) for all other commands.
 
-Explore [the docs](https://cooklang.org/cli/), which describe how to use CookCLI's automation tools.
+## Writing recipes
 
-### Customize your instance
-
-Add aisle configuration to `config/aisle.conf` to organize your shopping list by store section, and stock your pantry in `config/pantry.conf` to filter out items you already have.
+The [Cooklang syntax reference](https://cooklang.org/docs/spec/) explains how to write a recipe. Syntax highlighting for VS Code, Sublime Text and other editors is listed on [cooklang.org](https://cooklang.org/docs/syntax-highlighting/).
